@@ -1,0 +1,11 @@
+torch>=2.1
+transformers>=4.44
+datasets>=2.19
+peft>=0.11
+accelerate>=0.33
+pandas>=2.0
+tensorboard>=2.16
+matplotlib>=3.8
+numpy>=1.26
+modelscope>=1.17
+bitsandbytes>=0.43; platform_system != "Windows"
