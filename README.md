@@ -14,9 +14,8 @@
 ├── examples/
 │   └── sample_train_data.json        # instruction/input/output 数据格式示例
 ├── results/
-│   └── figures/                      # 可复现实验图
-├── docs/
-│   └── PEFT_medical_finetuning_practice.pdf
+│   └── figures/                      # 可复现实验图，默认提交 SVG
+├── docs/                             # 本地导出文档目录，PDF 不提交
 ├── data/
 │   └── README.md                     # 数据放置说明，本地数据不提交
 ├── requirements.txt
@@ -99,6 +98,6 @@ python src/plot_ablation_comparison.py --with-tiff
 ## 发布注意
 
 - `data/private/` 中的本地数据不会提交。
-- 模型权重、训练 checkpoint、TensorBoard 日志和缓存目录不会提交。
+- 模型权重、训练 checkpoint、TensorBoard 日志、缓存目录和可再生成的二进制导出文件不会提交。
 - 本仓库未包含模型权重和原始训练集；复现实验需要自行准备符合格式的数据和可访问的基础模型。
 - 当前未指定开源许可证；如需公开复用代码，建议后续补充 LICENSE。

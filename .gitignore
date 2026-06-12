@@ -32,6 +32,9 @@ models/
 # Generated large export formats
 *.tiff
 *.tif
+docs/*.pdf
+results/figures/*.pdf
+results/figures/*.png
 
 # Local temporary files
 tmp/
